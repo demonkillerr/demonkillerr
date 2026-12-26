@@ -6,7 +6,7 @@ I have worked on some of the world's largest HPC clusters including: ARCHER2 (EP
 
 ### Important Links
 If you are looking for ALG repositories, they can be found [here](https://github.com/arch-linux-gui).
-All public work Northeastern's Research Computing can be found [here](https://github.com/northeastern-rc).
+All public work of Northeastern's Research Computing can be found [here](https://github.com/northeastern-rc).
 
 
 ## 📫 Contact
